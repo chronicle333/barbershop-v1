@@ -1,11 +1,78 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
+import Layout from "../layouts/Layout.astro";
+import Hero from "../components/Hero.astro";
+import Services from "../components/Services.astro";
+import Pricing from "../components/Pricing.astro";
+import Portfolio from "../components/Portfolio.astro";
+import Team from "../components/Team.astro";
+import Testimonials from "../components/Testimonials.astro";
+import Contact from "../components/Contact.astro";
+import Location from "../components/Location.astro";
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+const siteName = "The Classic Cut Barbershop";
+const description =
+    "Where Tradition Meets Style - Premium Grooming for the Modern Gentleman. Classic haircuts, beard trims, hot towel shaves, and more in Springfield, IL.";
 ---
 
-<Layout>
-	<Welcome />
+<Layout
+    title={`${siteName} - Premium Grooming for the Modern Gentleman`}
+    description={description}
+>
+    <!-- Hero Section -->
+    <Hero />
+
+    <!-- Services Section -->
+    <Services />
+
+    <!-- Pricing Section -->
+    <Pricing />
+
+    <!-- Portfolio Section -->
+    <Portfolio />
+
+    <!-- Meet the Barbers Section -->
+    <Team />
+
+    <!-- Testimonials Section -->
+    <Testimonials />
+
+    <!-- Contact Form Section -->
+    <Contact />
+
+    <!-- Location Section -->
+    <Location />
 </Layout>
+
+<style>
+    /* Smooth scroll behavior for anchor links */
+    html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 80px; /* Offset for fixed navbar */
+    }
+
+    /* Section spacing adjustments */
+    section {
+        position: relative;
+    }
+
+    /* Ensure proper z-index for sections with fixed elements */
+    section:has(.lightbox),
+    section:has(.mobile-menu) {
+        z-index: 1;
+    }
+
+    /* Lightbox z-index override */
+    .lightbox {
+        z-index: 9999;
+    }
+
+    /* Mobile menu z-index override */
+    .mobile-menu {
+        z-index: 998;
+    }
+
+    /* Navbar z-index override */
+    .navbar {
+        z-index: 9997;
+    }
+</style>

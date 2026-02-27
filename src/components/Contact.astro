@@ -1,0 +1,633 @@
+---
+
+---
+
+<section id="contact" class="py-20 bg-[var(--bg-secondary)]">
+    <div class="container mx-auto px-6">
+        <!-- Section Header -->
+        <div class="section-header">
+            <h2>Book Your Appointment</h2>
+            <p>Schedule your grooming session with our expert barbers</p>
+        </div>
+
+        <div class="max-w-4xl mx-auto">
+            <div
+                class="bg-[var(--bg-primary)] rounded-2xl shadow-2xl overflow-hidden border border-[var(--border-color-light)]"
+            >
+                <!-- Walk-in Banner -->
+                <div class="walk-in-banner">
+                    <span class="flex items-center justify-center gap-2">
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                        >
+                            <path
+                                d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"
+                            ></path>
+                        </svg>
+                        Walk-ins Welcome
+                    </span>
+                </div>
+
+                <div class="p-8 md:p-12">
+                    <!-- Formspree Form -->
+                    <form
+                        id="bookingForm"
+                        action="https://formspree.io/f/your-form-id"
+                        method="POST"
+                        class="space-y-6"
+                    >
+                        <!-- Name Field -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label
+                                    for="name"
+                                    class="block text-[var(--text-primary)] font-semibold mb-2"
+                                >
+                                    Full Name <span
+                                        class="text-[var(--color-gold)]">*</span
+                                    >
+                                </label>
+                                <input
+                                    type="text"
+                                    id="name"
+                                    name="name"
+                                    required
+                                    placeholder="John Doe"
+                                    class="w-full px-4 py-3 rounded-lg border border-[var(--border-color-light)] bg-[var(--bg-secondary)] text-[var(--text-primary)] focus:outline-none focus:border-[var(--color-gold)] transition-colors duration-300"
+                                />
+                                <span
+                                    class="error-message text-red-500 text-sm mt-1 hidden"
+                                    id="nameError"
+                                    >Please enter your full name</span
+                                >
+                            </div>
+
+                            <!-- Phone Field -->
+                            <div>
+                                <label
+                                    for="phone"
+                                    class="block text-[var(--text-primary)] font-semibold mb-2"
+                                >
+                                    Phone Number <span
+                                        class="text-[var(--color-gold)]">*</span
+                                    >
+                                </label>
+                                <input
+                                    type="tel"
+                                    id="phone"
+                                    name="phone"
+                                    required
+                                    placeholder="(555) 123-4567"
+                                    class="w-full px-4 py-3 rounded-lg border border-[var(--border-color-light)] bg-[var(--bg-secondary)] text-[var(--text-primary)] focus:outline-none focus:border-[var(--color-gold)] transition-colors duration-300"
+                                />
+                                <span
+                                    class="error-message text-red-500 text-sm mt-1 hidden"
+                                    id="phoneError"
+                                    >Please enter a valid phone number</span
+                                >
+                            </div>
+                        </div>
+
+                        <!-- Email Field -->
+                        <div>
+                            <label
+                                for="email"
+                                class="block text-[var(--text-primary)] font-semibold mb-2"
+                            >
+                                Email Address <span
+                                    class="text-[var(--color-gold)]">*</span
+                                >
+                            </label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                required
+                                placeholder="john@example.com"
+                                class="w-full px-4 py-3 rounded-lg border border-[var(--border-color-light)] bg-[var(--bg-secondary)] text-[var(--text-primary)] focus:outline-none focus:border-[var(--color-gold)] transition-colors duration-300"
+                            />
+                            <span
+                                class="error-message text-red-500 text-sm mt-1 hidden"
+                                id="emailError"
+                                >Please enter a valid email address</span
+                            >
+                        </div>
+
+                        <!-- Service Selection -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label
+                                    for="service"
+                                    class="block text-[var(--text-primary)] font-semibold mb-2"
+                                >
+                                    Service <span
+                                        class="text-[var(--color-gold)]">*</span
+                                    >
+                                </label>
+                                <select
+                                    id="service"
+                                    name="service"
+                                    required
+                                    class="w-full px-4 py-3 rounded-lg border border-[var(--border-color-light)] bg-[var(--bg-secondary)] text-[var(--text-primary)] focus:outline-none focus:border-[var(--color-gold)] transition-colors duration-300 cursor-pointer"
+                                >
+                                    <option value="">Select a service</option>
+                                    <option value="classic-haircut"
+                                        >Classic Haircut - $25</option
+                                    >
+                                    <option value="beard-trim"
+                                        >Beard Trim & Shape - $15</option
+                                    >
+                                    <option value="hot-towel-shave"
+                                        >Hot Towel Shave - $20</option
+                                    >
+                                    <option value="kids-cut"
+                                        >Kids Cut - $18</option
+                                    >
+                                    <option value="fade-design"
+                                        >Fade & Design - $30</option
+                                    >
+                                    <option value="full-service"
+                                        >Full Service Package - $60</option
+                                    >
+                                </select>
+                                <span
+                                    class="error-message text-red-500 text-sm mt-1 hidden"
+                                    id="serviceError"
+                                    >Please select a service</span
+                                >
+                            </div>
+
+                            <!-- Preferred Date -->
+                            <div>
+                                <label
+                                    for="date"
+                                    class="block text-[var(--text-primary)] font-semibold mb-2"
+                                >
+                                    Preferred Date <span
+                                        class="text-[var(--color-gold)]">*</span
+                                    >
+                                </label>
+                                <input
+                                    type="date"
+                                    id="date"
+                                    name="date"
+                                    required
+                                    class="w-full px-4 py-3 rounded-lg border border-[var(--border-color-light)] bg-[var(--bg-secondary)] text-[var(--text-primary)] focus:outline-none focus:border-[var(--color-gold)] transition-colors duration-300 cursor-pointer"
+                                />
+                                <span
+                                    class="error-message text-red-500 text-sm mt-1 hidden"
+                                    id="dateError"
+                                    >Please select a preferred date</span
+                                >
+                            </div>
+                        </div>
+
+                        <!-- Message Field -->
+                        <div>
+                            <label
+                                for="message"
+                                class="block text-[var(--text-primary)] font-semibold mb-2"
+                            >
+                                Additional Notes
+                            </label>
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="4"
+                                placeholder="Any special requests or notes for our barbers..."
+                                class="w-full px-4 py-3 rounded-lg border border-[var(--border-color-light)] bg-[var(--bg-secondary)] text-[var(--text-primary)] focus:outline-none focus:border-[var(--color-gold)] transition-colors duration-300 resize-none"
+                            ></textarea>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <div class="flex items-center justify-between">
+                            <p class="text-[var(--text-secondary)] text-sm">
+                                <span class="text-[var(--color-gold)]">*</span> Required
+                                fields
+                            </p>
+                            <button
+                                type="submit"
+                                class="btn-primary rounded-lg flex items-center gap-2 shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300"
+                            >
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="20"
+                                    height="20"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path
+                                        d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+                                    ></path>
+                                    <circle cx="12" cy="7" r="4"></circle>
+                                </svg>
+                                Book Appointment
+                            </button>
+                        </div>
+                    </form>
+
+                    <!-- Success Message -->
+                    <div id="successMessage" class="hidden text-center py-12">
+                        <div
+                            class="w-20 h-20 bg-[var(--color-gold)]/20 rounded-full flex items-center justify-center mx-auto mb-6"
+                        >
+                            <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="40"
+                                height="40"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                class="text-[var(--color-gold)]"
+                            >
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"
+                                ></path>
+                                <polyline points="22 4 12 14.01 9 11.01"
+                                ></polyline>
+                            </svg>
+                        </div>
+                        <h3
+                            class="text-3xl font-bold text-[var(--text-primary)] mb-4"
+                        >
+                            Booking Confirmed!
+                        </h3>
+                        <p class="text-[var(--text-secondary)] text-lg mb-6">
+                            Thank you for choosing The Classic Cut Barbershop.
+                            We'll contact you shortly to confirm your
+                            appointment.
+                        </p>
+                        <button id="resetForm" class="btn-secondary rounded-lg">
+                            Book Another Appointment
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Info Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12">
+                <div
+                    class="bg-[var(--bg-primary)] rounded-xl p-6 text-center border border-[var(--border-color-light)]"
+                >
+                    <div
+                        class="w-14 h-14 bg-[var(--color-gold)]/10 rounded-full flex items-center justify-center mx-auto mb-4"
+                    >
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="28"
+                            height="28"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            class="text-[var(--color-gold)]"
+                        >
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                            ></path>
+                        </svg>
+                    </div>
+                    <h4 class="text-[var(--text-primary)] font-bold mb-2">
+                        Call Us
+                    </h4>
+                    <a
+                        href="tel:5551234567"
+                        class="text-[var(--color-gold)] hover:text-[var(--color-gold-dark)] transition-colors duration-300 font-semibold"
+                        >(555) 123-4567</a
+                    >
+                </div>
+
+                <div
+                    class="bg-[var(--bg-primary)] rounded-xl p-6 text-center border border-[var(--border-color-light)]"
+                >
+                    <div
+                        class="w-14 h-14 bg-[var(--color-gold)]/10 rounded-full flex items-center justify-center mx-auto mb-4"
+                    >
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="28"
+                            height="28"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            class="text-[var(--color-gold)]"
+                        >
+                            <path
+                                d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                            ></path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                    </div>
+                    <h4 class="text-[var(--text-primary)] font-bold mb-2">
+                        Email Us
+                    </h4>
+                    <a
+                        href="mailto:bookings@classiccutbarbers.com"
+                        class="text-[var(--color-gold)] hover:text-[var(--color-gold-dark)] transition-colors duration-300 font-semibold"
+                        >bookings@classiccutbarbers.com</a
+                    >
+                </div>
+
+                <div
+                    class="bg-[var(--bg-primary)] rounded-xl p-6 text-center border border-[var(--border-color-light)]"
+                >
+                    <div
+                        class="w-14 h-14 bg-[var(--color-gold)]/10 rounded-full flex items-center justify-center mx-auto mb-4"
+                    >
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="28"
+                            height="28"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            class="text-[var(--color-gold)]"
+                        >
+                            <rect x="1" y="3" width="15" height="13"></rect>
+                            <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"
+                            ></polygon>
+                            <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                            <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                        </svg>
+                    </div>
+                    <h4 class="text-[var(--text-primary)] font-bold mb-2">
+                        Visit Us
+                    </h4>
+                    <p class="text-[var(--text-secondary)]">
+                        123 Main Street<br />Downtown, Springfield, IL 62701
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+    // Set minimum date to today
+    const dateInput = document.getElementById("date");
+    if (dateInput) {
+        const today = new Date().toISOString().split("T")[0];
+        (dateInput as HTMLInputElement).setAttribute("min", today);
+    }
+
+    // Form validation and submission
+    const form = document.getElementById("bookingForm");
+    const successMessage = document.getElementById("successMessage");
+    const resetButton = document.getElementById("resetForm");
+
+    // Get input elements for real-time validation
+    const nameInput = document.getElementById("name");
+    const emailInput = document.getElementById("email");
+    const phoneInput = document.getElementById("phone");
+    const serviceInput = document.getElementById("service");
+    const dateInputForm = document.getElementById("date");
+
+    // Validation functions
+    function validateName(name: string) {
+        return name.trim().length >= 2;
+    }
+
+    function validateEmail(email: string) {
+        const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        return re.test(email);
+    }
+
+    function validatePhone(phone: string) {
+        const re = /^[\+]?[(]?[0-9]{3}[)]?[-\s\.]?[0-9]{3}[-\s\.]?[0-9]{4,6}$/;
+        return re.test(phone);
+    }
+
+    function validateService(service: string) {
+        return service !== "";
+    }
+
+    function validateDate(date: string) {
+        return date !== "";
+    }
+
+    // Show/hide error messages
+    function showError(fieldId: string, show: boolean) {
+        const errorElement = document.getElementById(fieldId + "Error");
+        const inputElement = document.getElementById(fieldId);
+
+        if (show) {
+            if (errorElement) {
+                errorElement.classList.remove("hidden");
+            }
+            if (inputElement) {
+                inputElement.classList.add("border-red-500");
+                inputElement.classList.remove(
+                    "border-[var(--border-color-light)]",
+                );
+            }
+        } else {
+            if (errorElement) {
+                errorElement.classList.add("hidden");
+            }
+            if (inputElement) {
+                inputElement.classList.remove("border-red-500");
+                inputElement.classList.add(
+                    "border-[var(--border-color-light)]",
+                );
+            }
+        }
+    }
+
+    // Form submit handler
+    if (form) {
+        form.addEventListener("submit", async (e) => {
+            e.preventDefault();
+
+            const name = nameInput ? (nameInput as HTMLInputElement).value : "";
+            const email = emailInput
+                ? (emailInput as HTMLInputElement).value
+                : "";
+            const phone = phoneInput
+                ? (phoneInput as HTMLInputElement).value
+                : "";
+            const service = serviceInput
+                ? (serviceInput as HTMLInputElement).value
+                : "";
+            const date = dateInputForm
+                ? (dateInputForm as HTMLInputElement).value
+                : "";
+
+            let isValid = true;
+
+            // Validate all fields
+            if (!validateName(name)) {
+                showError("name", true);
+                isValid = false;
+            } else {
+                showError("name", false);
+            }
+
+            if (!validateEmail(email)) {
+                showError("email", true);
+                isValid = false;
+            } else {
+                showError("email", false);
+            }
+
+            if (!validatePhone(phone)) {
+                showError("phone", true);
+                isValid = false;
+            } else {
+                showError("phone", false);
+            }
+
+            if (!validateService(service)) {
+                showError("service", true);
+                isValid = false;
+            } else {
+                showError("service", false);
+            }
+
+            if (!validateDate(date)) {
+                showError("date", true);
+                isValid = false;
+            } else {
+                showError("date", false);
+            }
+
+            if (isValid) {
+                // Submit to Formspree
+                const formData = new FormData(form as HTMLFormElement);
+
+                try {
+                    const response = await fetch(
+                        (form as HTMLFormElement).action,
+                        {
+                            method: "POST",
+                            body: formData,
+                            headers: {
+                                Accept: "application/json",
+                            },
+                        },
+                    );
+
+                    if (response.ok) {
+                        // Show success message
+                        if (form && successMessage) {
+                            form.classList.add("hidden");
+                            successMessage.classList.remove("hidden");
+                            (form as HTMLFormElement).reset();
+                        }
+                    } else {
+                        alert(
+                            "There was a problem submitting your form. Please try again.",
+                        );
+                    }
+                } catch (error) {
+                    alert(
+                        "There was a problem submitting your form. Please try again.",
+                    );
+                }
+            }
+        });
+    }
+
+    // Reset button handler
+    if (resetButton) {
+        resetButton.addEventListener("click", () => {
+            if (successMessage && form) {
+                successMessage.classList.add("hidden");
+                form.classList.remove("hidden");
+            }
+        });
+    }
+
+    // Real-time validation on input
+    if (nameInput) {
+        nameInput.addEventListener("input", function () {
+            if (validateName((this as HTMLInputElement).value)) {
+                showError("name", false);
+            }
+        });
+    }
+
+    if (emailInput) {
+        emailInput.addEventListener("input", function () {
+            if (validateEmail((this as HTMLInputElement).value)) {
+                showError("email", false);
+            }
+        });
+    }
+
+    if (phoneInput) {
+        phoneInput.addEventListener("input", function () {
+            if (validatePhone((this as HTMLInputElement).value)) {
+                showError("phone", false);
+            }
+        });
+    }
+
+    if (serviceInput) {
+        serviceInput.addEventListener("change", function () {
+            if (validateService((this as HTMLInputElement).value)) {
+                showError("service", false);
+            }
+        });
+    }
+
+    if (dateInputForm) {
+        dateInputForm.addEventListener("change", function () {
+            if (validateDate((this as HTMLInputElement).value)) {
+                showError("date", false);
+            }
+        });
+    }
+</script>
+
+<style>
+    .walk-in-banner {
+        background: linear-gradient(
+            135deg,
+            var(--color-gold) 0%,
+            var(--color-gold-dark) 100%
+        );
+        color: var(--color-black);
+        padding: 1rem;
+        text-align: center;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+    }
+
+    input[type="date"]::-webkit-calendar-picker-indicator {
+        cursor: pointer;
+        filter: invert(0.5);
+    }
+
+    [data-theme="dark"] input[type="date"]::-webkit-calendar-picker-indicator {
+        filter: invert(1);
+    }
+
+    @media (max-width: 768px) {
+        .section-header h2 {
+            font-size: 2rem;
+        }
+    }
+</style>
